@@ -21,8 +21,5 @@ I'm passionate about technology, problem-solving and building things. Currently 
 - AI-powered applications
 - Open-source & hackathons
 
-### 🤝 Connect With Me
-- [LinkedIn](https://www.linkedin.com/in/lalanasahithi/)
-- [GitHub](https://github.com/Lalanasahithi)
 
 
